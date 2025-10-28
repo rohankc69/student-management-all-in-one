@@ -1,0 +1,30 @@
+# Core Dependencies
+flask==3.1.0
+flask-cors==5.0.0
+pandas==2.2.3
+numpy==1.26.4
+xgboost==3.1.1
+scikit-learn==1.6.1
+
+# API Integration
+requests==2.32.5
+
+# Automation System - Email
+sendgrid==6.11.0
+
+# Automation System - SMS/Voice
+twilio==9.5.0
+
+# Automation System - LLM
+openai==1.59.4
+anthropic==0.42.0
+
+# Automation System - Database
+sqlalchemy==2.0.36
+python-dotenv==1.0.1
+
+# Automation System - Scheduler
+apscheduler==3.10.4
+
+# Optional: PostgreSQL support
+# psycopg2-binary==2.9.10
